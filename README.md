@@ -1,6 +1,6 @@
 ![Jenifer Szwejbka — Connecting ideas through design](assets/header.png)
 
-[Portfolio](https://jeniferszwejbka.com/) · [Résumé](https://design-resume-gallery.netlify.app/) · [About me](https://about-me-profile-js.netlify.app/)
+[Website](https://jeniferszwejbka.com/) · [Résumé](https://design-resume-gallery.netlify.app/) · [About me](https://about-me-profile-js.netlify.app/) · [Portfolio](https://creative-design-gallery.netlify.app/) · [Connect](https://connecting-ideas-gallery.netlify.app/)
 
 ## Where design meets technology
 
@@ -19,11 +19,11 @@ Independent creative studies and experiments. Nash in Motion is an independent s
 
 **[JenOS Studio](https://github.com/jeniferfly/JenOS-Studio)** — Reusable components, design systems, AI workflows and creative infrastructure.
 
-**[Design portfolio](https://github.com/jeniferfly/design-portfolio)** — Selected design work and creative technology projects.
+**[Design Portfolio](https://github.com/jeniferfly/design-portfolio)** — Selected design work and creative technology projects.
 
-**[Design studio](https://github.com/jeniferfly/design-playground)** - A creative workspace for design systems, AI workflows, and interactive experiences.
+**[Design Studio](https://github.com/jeniferfly/design-playground)** - A creative workspace for design systems, AI workflows, and interactive experiences.
 
-**AI Performance Creative Lab** — An ongoing independent exploration of creative strategy, AI-assisted production and proposed testing methods. No campaign performance results are claimed.
+**[AI Performance Creative Lab](https://creative-studio-gallery.netlify.app/)** — An ongoing independent exploration of creative strategy, AI-assisted production and proposed testing methods. No campaign performance results are claimed.
 
 ## Creative toolkit
 
