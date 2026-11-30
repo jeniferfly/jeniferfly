@@ -1,0 +1,3 @@
+# GitHub profile design — v1.0
+
+Create a public repository named `jeniferfly` under the `jeniferfly` account, or inspect the existing repository before replacing anything. Upload README.md and the assets folder at repository root, then commit to the default branch. GitHub displays the profile README automatically. Do not upload the ZIP itself. Preview in light and dark modes and on mobile. Keep PNGs as display assets and SVGs as editable sources. Project artwork comes from Creative Studio v4 and Connections v1. The header is newly composed. The project cards are illustrative, not live campaign results. Add the Creative Studio and Connections URLs when confirmed. No email address is included in this public package. Keep previous versions locally before updating.
