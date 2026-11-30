@@ -10,8 +10,8 @@ I'm a multidisciplinary designer exploring visual design, brand systems, interac
 
 | | |
 |:---:|:---:|
-| ![RELAY — AI Brand Expression Lab](assets/relay.png) | ![FORM & FIELD — Generative Identity Lab](assets/form-field.png) |
-| ![Nash in Motion — independent speculative campaign framework](assets/nash.png) | [![ECHO / SHIFT — Interactive experience lab](assets/echo.png)](https://echo-shift-experiment.netlify.app/) |
+| [![ECHO / SHIFT — Interactive experience lab](assets/echo.png)](https://echo-shift-experiment.netlify.app/) | ![FORM & FIELD — Generative Identity Lab](assets/form-field.png) | 
+| ![Nash in Motion — independent speculative campaign framework](assets/nash.png) | ![RELAY — AI Brand Expression Lab](assets/relay.png) |
 
 Independent creative studies and experiments. Nash in Motion is an independent speculative concept, not commissioned or endorsed by Nash. ECHO / SHIFT is an evolving interactive experiment.
 
