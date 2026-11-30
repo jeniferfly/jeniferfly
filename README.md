@@ -19,7 +19,7 @@ Independent creative studies and experiments. Nash in Motion is an independent s
 
 **[Design Portfolio](https://github.com/jeniferfly/design-portfolio)** — Selected design work and creative technology projects.
 
-**[Design Studio](https://github.com/jeniferfly/design-playground)** - A creative workspace for design systems, AI workflows, and interactive experiences.
+**[Creative Design Hub](https://github.com/jeniferfly/design-playground)** - A creative workspace for design systems, AI workflows, and interactive experiences.
 
 **[AI Performance Creative Lab](https://creative-studio-gallery.netlify.app/)** — An ongoing independent exploration of creative strategy and AI-assisted production. 
 
