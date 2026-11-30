@@ -1,6 +1,6 @@
 ![Jenifer Szwejbka — Connecting ideas through design](assets/header.png)
 
-[Website](https://jeniferszwejbka.com/) · [Résumé](https://design-resume-gallery.netlify.app/) · [About me](https://about-me-profile-js.netlify.app/) · [Portfolio](https://creative-design-gallery.netlify.app/) · [Connect](https://connecting-ideas-gallery.netlify.app/)
+[About me](https://about-me-profile-js.netlify.app/) · [Résumé](https://design-resume-gallery.netlify.app/) · [Portfolio](https://creative-design-gallery.netlify.app/) · [Connect](https://connecting-ideas-gallery.netlify.app/) · [Website](https://jeniferszwejbka.com/)
 
 ## Where design meets technology
 
